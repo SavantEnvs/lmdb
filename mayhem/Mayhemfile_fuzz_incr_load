@@ -1,0 +1,11 @@
+project: savantenvs/lmdb
+target: fuzz_incr_load
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_incr_load/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/fuzz_incr_load
+    libfuzzer: true
+    timeout: 1

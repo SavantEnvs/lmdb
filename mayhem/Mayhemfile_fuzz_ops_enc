@@ -1,0 +1,11 @@
+project: savantenvs/lmdb
+target: fuzz_ops_enc
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ops_enc/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/fuzz_ops_enc
+    libfuzzer: true
+    timeout: 5

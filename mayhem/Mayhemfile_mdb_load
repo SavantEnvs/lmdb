@@ -1,0 +1,11 @@
+project: savantenvs/lmdb
+target: mdb_load
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mdb_load/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/mdb_load_afl @@
+    afl: true
+    timeout: 5

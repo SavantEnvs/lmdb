@@ -1,0 +1,14 @@
+Status of Main DB
+  Page size: 1024
+  Tree depth: 2
+  Branch pages: 1
+  Leaf pages: 22
+  Overflow pages: 18
+  Entries: 301
+Status of dups
+  Page size: 1024
+  Tree depth: 2
+  Branch pages: 1
+  Leaf pages: 2
+  Overflow pages: 0
+  Entries: 40
